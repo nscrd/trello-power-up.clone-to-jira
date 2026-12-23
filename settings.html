@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="https://p.trellocdn.com/power-up.min.css" />
+    <script src="https://p.trellocdn.com/power-up.min.js"></script>
+    <script src="./js/config.js"></script>
+  </head>
+  <body>
+    <div id="content">
+      <label for="webhookUrl">Webhook-Adresse (Make)</label>
+      <input id="webhookUrl" type="url" placeholder="https://hook.eu1.make.com/…" autocomplete="off" />
+
+      <label for="apiKey">API-Key (Header x-make-apikey)</label>
+      <input id="apiKey" type="password" autocomplete="off" />
+
+      <button id="save" class="mod-primary">Speichern</button>
+      <p id="saveStatus"></p>
+
+      <hr />
+      <label>Trello-Autorisierung (zum Abhaken von Karten)</label>
+      <p id="authStatus"></p>
+      <button id="authorize">Mit Trello verbinden</button>
+    </div>
+    <script src="./js/settings.js"></script>
+  </body>
+</html>
