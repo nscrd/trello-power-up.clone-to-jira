@@ -3,5 +3,5 @@
 window.POWERUP_CONFIG = {
   // API-Key des Power-Ups aus https://trello.com/power-ups/admin (Reiter "API key")
   appKey: 'ez8dgfZzYiKn1ogDCSI5wpYpqeg8R7gP',
-  appName: 'Zu Jira kopieren',
+  appName: 'Clone to Jira',
 };
